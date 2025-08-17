@@ -5,8 +5,8 @@ Repository ini dibuat sebagai materi LLM-Powered Chatbot with Streamlit. Pada re
 Setup & Installation
 1. Clone atau download repostiroy ini
 ```bash
-git clone https://github.com/mazprimrez/sic6-chatbot-with-streamlit.git
-cd sic6-chatbot-with-streamlit
+git clone https://github.com/azharkhairaa/chatbot.git
+cd chatbot-master
 ```
 2. Install Dependencies:
 ```bash
